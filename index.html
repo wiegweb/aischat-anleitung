@@ -303,7 +303,7 @@ const scrollies=[];
 if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
  document.documentElement.classList.add('js-scrolly');
  for(const blk of document.querySelectorAll('[data-hl]')){
-  const items=[...blk.querySelectorAll('[data-m]')];
+  const items=[...blk.querySelectorAll('[data-m]:not(.kreis):not(.pfeil)')];
   if(!items.length)continue;
   const keys=items.map(el=>el.dataset.m);
   const media=[...blk.querySelectorAll('.shot')];const zb=blk.querySelector('[data-zoom]');
